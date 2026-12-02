@@ -1,0 +1,6 @@
+{
+  "name": "CleanFlow Studio",
+  "description": "Automate data cleaning, preprocessing pipelines, Python/Excel/Power BI code generation, and executive visual reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
